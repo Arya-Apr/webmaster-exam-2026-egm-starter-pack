@@ -8,4 +8,4 @@
 
 ## Front end
 
-1. use n`pm run dev`
+1. use `npm run dev`
