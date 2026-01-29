@@ -1,9 +1,9 @@
 1. Give the full name of these acronyms. [0.5 marks each]  
-   HTML - Hypertext Markup Language
-   CSS - Cascading Style Sheets
-   HTTP - Hypertext Transfer Protocol
-   DNS - Domain Name Server
-   API - Application Programming Interface
+   HTML - Hypertext Markup Language  
+   CSS - Cascading Style Sheets  
+   HTTP - Hypertext Transfer Protocol  
+   DNS - Domain Name Server  
+   API - Application Programming Interface  
    CDN - Content Delivery Network
 
 2. JPEG, GIF, HEIC and WEBP are all image file formats. Which one would you use on atlas, and why?  
@@ -16,11 +16,11 @@
    A. HTTPS normally runs on TCP port 443. It is preferred over HTTP because it encrypts all communication using TLS/SSL, protecting data from eavesdropping, tampering, and man-in-the-middle attacks—essential for any site handling credentials, personal info, or compliance. HTTP sends everything in plaintext, making it trivially interceptable on shared networks.
 
 5. Give the official (as per RFC 2616) name for these HTTP response codes. [0.5 marks each]  
-   200 - OK
-   302 - Found
-   400 - Bad Request
-   403 - Forbidden
-   404 - Not Found
+   200 - OK  
+   302 - Found  
+   400 - Bad Request  
+   403 - Forbidden  
+   404 - Not Found  
    500 - Internal Server Error
 
 6. Describe one thing you can do to make a website more accessible to screen readers. Explain why it helps.  
